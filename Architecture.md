@@ -1,79 +1,185 @@
 # CloudPulse-AI Architecture
 
-## Overview
+## System Overview
 
-CloudPulse-AI follows a modern cloud-native architecture combining frontend visualization, scalable backend APIs, AI intelligence, and cloud infrastructure monitoring.
+CloudPulse-AI follows a modern cloud-native architecture that combines frontend visualization, scalable backend services, artificial intelligence, and cloud infrastructure intelligence.
 
-## High Level Architecture
+The platform is designed using a modular architecture where each service is independently scalable and maintainable.
 
-User
- |
-Frontend (React + TypeScript + Vite)
- |
-FastAPI Backend
- |
---------------------------------
-|              |               |
-Database     AI Engine      Cloud APIs
-(PostgreSQL) (RAG + Agents)  AWS/Azure/GCP
+---
 
-## Frontend Layer
+# High-Level Architecture
 
-Technology:
+
+                    Users
+                      |
+                      |
+              React Web Dashboard
+                      |
+                      |
+              FastAPI API Gateway
+                      |
+        --------------------------------
+        |              |               |
+        |              |               |
+  AI Intelligence   Data Layer    Cloud Integrations
+        |              |               |
+        |              |               |
+ RAG Pipeline     PostgreSQL       AWS / Azure / GCP
+ AI Agents        Redis            Kubernetes
+ Prediction       Vector Store
+
+
+---
+
+# Frontend Layer
+
+## Technology Stack
+
 - React 18
 - TypeScript
+- Vite
 - Tailwind CSS
 - React Query
 - Framer Motion
 
-Responsibilities:
-- Interactive dashboards
+
+## Responsibilities
+
+The frontend provides:
+
+- Real-time cloud dashboards
 - Infrastructure visualization
-- Real-time monitoring
-- AI recommendations
+- AI assistant interface
+- Kubernetes monitoring views
+- Digital twin simulations
+- Workflow automation UI
 
 
-## Backend Layer
+---
 
-Technology:
+# Backend Layer
+
+## Technology Stack
+
 - FastAPI
+- Python
 - SQLAlchemy
 - PostgreSQL
 - Redis
 
-Responsibilities:
-- REST APIs
+
+## Responsibilities
+
+The backend manages:
+
+- REST API services
 - Authentication
-- RBAC
+- Authorization
+- Business logic
 - Data processing
 - Service orchestration
 
 
-## AI Intelligence Layer
+---
 
-Components:
+# AI Intelligence Layer
 
-### RAG Pipeline
-Provides context-aware responses using enterprise infrastructure data.
+CloudPulse-AI integrates AI capabilities for autonomous cloud operations.
 
-### AI Agents
+
+## RAG Pipeline
+
+Retrieval Augmented Generation enables the AI system to understand infrastructure context and provide accurate recommendations.
+
+
+## AI Agents
+
 Autonomous agents analyze:
+
 - Logs
 - Metrics
 - Incidents
 - Cloud resources
+- Kubernetes events
 
-### Predictive Analytics
-Detects:
-- Possible failures
+
+## Predictive Analytics
+
+The prediction engine identifies:
+
+- Potential failures
 - Performance degradation
-- Cost optimization opportunities
+- Infrastructure risks
+- Optimization opportunities
 
 
-## Core Modules
+---
 
-1. Multi-cloud Observability
-2. Kubernetes Intelligence
-3. Digital Twin Simulation
-4. Workflow Automation
-5. AI Operations Assistant
+# Core Platform Modules
+
+
+## Multi-Cloud Observability
+
+Provides unified visibility across cloud environments.
+
+Features:
+
+- Resource discovery
+- Cloud health monitoring
+- Infrastructure analysis
+
+
+## Kubernetes Intelligence
+
+Provides deep container orchestration insights.
+
+Features:
+
+- Cluster monitoring
+- Pod analysis
+- Node intelligence
+- Deployment tracking
+
+
+## Workflow Automation
+
+Enables automated operational workflows.
+
+Features:
+
+- Workflow builder
+- Task execution
+- Automated remediation
+
+
+## Digital Twin Simulation
+
+Creates virtual infrastructure models for safe experimentation.
+
+Features:
+
+- What-if analysis
+- Blast radius prediction
+- Infrastructure simulation
+
+
+---
+
+# Design Principles
+
+## Scalability
+
+Services are designed using modular architecture for horizontal scaling.
+
+## Reliability
+
+Fault isolation and monitoring ensure platform availability.
+
+## Security
+
+Authentication, authorization, and secure API communication protect enterprise data.
+
+## AI-Driven Operations
+
+Artificial intelligence reduces manual cloud management effort through automation and prediction.
