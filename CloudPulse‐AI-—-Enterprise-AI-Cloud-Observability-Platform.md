@@ -1,46 +1,124 @@
-Welcome to the CloudPulse-AI wiki!
 # CloudPulse-AI
 
-CloudPulse-AI is an AI-powered enterprise cloud observability and AIOps platform that provides intelligent monitoring, automation, prediction, and simulation capabilities.
-![alt](url)
+## Enterprise AI Cloud Observability Platform
 
-📌 Home
-   └── Project overview (DONE)
+CloudPulse-AI is an AI-powered cloud operations platform designed to provide intelligent infrastructure monitoring, automated incident response, predictive analytics, and simulation-driven decision making.
 
-📌 Architecture
-   └── System architecture diagram
-   └── Backend flow
-   └── AI pipeline flow
+The platform combines **Cloud Observability, AIOps, Kubernetes Intelligence, Workflow Automation, and Digital Twin Simulation** into a unified enterprise control center.
 
-📌 Features
-   └── AI Observability
-   └── Multi-cloud monitoring
-   └── Kubernetes intelligence
-   └── Digital Twin simulation
-   └── Workflow automation
+---
 
-📌 Backend Documentation
-   └── FastAPI structure
-   └── API endpoints
-   └── Database models
-   └── Authentication & RBAC
+# 🚀 Core Capabilities
 
-📌 AI Engine
-   └── RAG architecture
-   └── Vector database
-   └── AI agents
-   └── Prediction engine
+## ☁️ Multi-Cloud Observability
 
-📌 Frontend Documentation
-   └── React architecture
-   └── Components
-   └── Dashboard modules![alt](url)
+Monitor and analyze cloud infrastructure across multiple environments.
 
-📌 Deployment Guide
-   └── Local setup
-   └── Docker deployment
-   └── Cloud deployment
+Capabilities:
+- Cloud resource discovery
+- Infrastructure visualization
+- Health monitoring
+- Performance analysis
 
-📌 Roadmap
-   └── Completed features
-   └── Future improvements
+
+## 🤖 AI Operations Engine
+
+AI-powered analysis layer for intelligent cloud operations.
+
+Capabilities:
+- Incident investigation
+- Root cause analysis
+- AI recommendations
+- Predictive insights
+
+
+## ☸ Kubernetes Intelligence
+
+Advanced Kubernetes monitoring and management.
+
+Capabilities:
+- Cluster visibility
+- Node and pod analysis
+- Container intelligence
+- Deployment monitoring
+
+
+## 🔄 Workflow Automation
+
+Automate operational tasks using intelligent workflows.
+
+Capabilities:
+- Visual workflow builder
+- Automated remediation
+- Execution tracking
+
+
+## 🧬 Digital Twin Simulation
+
+Simulate infrastructure changes before applying them.
+
+Capabilities:
+- What-if analysis
+- Blast radius prediction
+- Infrastructure modeling
+
+
+---
+
+# 🏗 Technology Stack
+
+## Frontend
+
+- React 18
+- TypeScript
+- Vite
+- Tailwind CSS
+- React Query
+- Framer Motion
+
+
+## Backend
+
+- FastAPI
+- Python
+- SQLAlchemy
+- PostgreSQL
+- Redis
+
+
+## AI Layer
+
+- RAG Pipeline
+- Vector Search
+- AI Agents
+- Predictive Analytics
+
+
+## Infrastructure
+
+- Docker
+- Kubernetes
+- Cloud Platforms
+
+
+---
+
+# 🎯 Vision
+
+Build an autonomous cloud operations platform capable of detecting, predicting, and resolving infrastructure problems using artificial intelligence.
+
+The goal is to reduce manual cloud operations effort and enable proactive infrastructure management.
+
+---
+
+# 📚 Documentation
+
+Detailed documentation:
+
+- Architecture
+- Features
+- API Reference
+- AI Engine
+- Deployment Guide
+- Security Model
+- Roadmap
